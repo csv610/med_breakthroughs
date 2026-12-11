@@ -1,14 +1,14 @@
 # 100 Medical Breakthroughs That Changed Human Survival
 
-This project contains a LaTeX book about 100 medical and public-health breakthroughs that helped reduce death and disability. The chapters are presented in an approximate order of population-level impact and cover prevention, medicines, surgery, diagnostics, maternal and newborn care, and health systems. The book also includes a separate essay on the Indian medical paradox and a compiled evidence and references section.
+This project contains a LaTeX book about 100 medical and public-health breakthroughs that helped reduce death and disability. The chapters are presented in an approximate order of population-level impact and cover prevention, medicines, surgery, diagnostics, maternal and newborn care, and health systems. The book also includes an opening essay on India's health transition and a compiled evidence and references section.
 
 ## Project contents
 
 - `med_breakthoughs.tex` is the main book source and includes the 100 numbered chapters.
 - `chapters/` contains the individual chapter sources, numbered to match their order in the book.
-- `indian_medical_paradox.tex` contains a standalone essay included near the beginning of the book.
+- `indian_medical_paradox.tex` contains the opening essay, “India's Health Transition: Lessons for Global Medicine.”
 - `references.tex` contains the bibliography and evidence notes.
-- `med_breakthoughs.pdf` is a previously compiled copy of the book.
+- `med_breakthoughs.pdf` is the compiled book.
 
 ## Build the book
 
