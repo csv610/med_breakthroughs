@@ -1,0 +1,50 @@
+\chapter{Pulse oximetry}
+
+\section{Introduction}
+Hypoxemia—insufficient oxygenation of arterial blood—is a lethal common pathway across critical illness, respiratory infections, anesthesia, and trauma. Before the invention of pulse oximetry, detecting arterial hypoxemia relied on visual observation of cyanosis (bluish skin discoloration). However, clinical cyanosis is notoriously subjective, highly unreliable in dark-skinned individuals, and typically does not manifest until arterial oxygen saturation (SpO2) has plummeted to dangerously low levels (below 75 to 80 percent), by which time hypoxic cellular damage may already be irreversible. Pulse oximetry revolutionized clinical medicine by providing continuous, non-invasive, instantaneous quantitative monitoring of arterial hemoglobin oxygen saturation at the bedside.
+
+
+
+\section{Past practices versus modern care}
+\textbf{In the past:} Detecting hypoxemia (low oxygen in arterial blood) historically relied on visual inspection of the patient's skin and mucous membranes for cyanosis (a bluish tint). However, clinical cyanosis is notoriously late, subjective, and completely undetectable in dark-skinned patients until arterial oxygen saturation drops below 75 to 80 percent, by which time hypoxic cardiac arrest and permanent brain damage may already have occurred. The only objective alternative was painful, invasive arterial blood gas (ABG) puncture, which required laboratory equipment and took hours to return.
+
+\textbf{Today:} Pulse oximetry is the universal "fifth vital sign." A compact, non-invasive optical sensor clipped onto a patient's finger or earlobe transmits red (660 nm) and infrared (940 nm) light through the vascular bed, calculating arterial hemoglobin oxygen saturation ($SpO_2$) and pulse rate in real time. Continuous pulse oximetry in operating rooms has slashed anesthetic hypoxemia deaths, while routine pediatric pulse oximetry screening in acute pneumonia identifies "silent hypoxemia" early, cutting inpatient childhood pneumonia mortality by over 35 percent.
+
+\section{History and biophysical mechanism}
+The modern pulse oximeter was invented in the early 1970s in Tokyo by Japanese bioengineer Takuo Aoyagi at Nihon Kohden, and independently by Susumu Nakajima. Aoyagi realized that by isolating the pulsating arterial component of transmitted light from the non-pulsatile background absorption of venous blood, skin, and cartilage, arterial saturation could be measured non-invasively. In the 1980s, anesthesiologist John Severinghaus and software engineer William New adapted the technology into commercial bedside monitors (Nellcor), making pulse oximetry a mandatory safety standard in operating rooms.
+
+Mechanistically, pulse oximetry combines optical spectrophotometry and photoplethysmography:
+\begin{itemize}
+\item A probe placed across a peripheral pulsatile vascular bed (such as a finger, earlobe, or infant foot) houses two low-power light-emitting diodes (LEDs): red light (wavelength ~660 nm) and infrared light (wavelength ~940 nm).
+\item Oxygenated hemoglobin (HbO2) absorbs more infrared light and allows more red light to pass through, whereas deoxygenated hemoglobin (RHb) absorbs significantly more red light and transmits infrared light.
+\item A photodetector on the opposing side measures the ratio of transmitted red to infrared light ($R$). By isolating the time-variant pulsatile AC component (arterial inflow) from the constant DC component (venous blood and tissue), a microprocessor calculates the exact ratio of absorbance and correlates it with an empirical calibration curve to display the arterial oxygen saturation ($SpO_2$) and heart rate in real time.
+\end{itemize}
+
+\section{Clinical contribution and the "Fifth Vital Sign"}
+Pulse oximetry is rightfully heralded as the "fifth vital sign," indispensable across clinical practice. In operating rooms and postoperative recovery units, continuous pulse oximetry drastically reduced unrecognized hypoxic brain injury and anesthetic mortality. In pediatric triage, screening for silent hypoxemia in acute pneumonia identifies children requiring immediate oxygen therapy, cutting inpatient mortality by over one third. During the COVID-19 pandemic, pulse oximetry proved vital in diagnosing "silent" or "happy" hypoxemia, where patients developed life-threatening desaturations without proportional respiratory distress. \cite{who_pulse_ox}
+
+\section{Limitations, racial bias and global access}
+Pulse oximetry has recognized technical limitations: motion artifacts, severe peripheral vasoconstriction, hypothermia, shock, intravenous dyes (methylene blue), and nail polish cause erroneous readings. Furthermore, standard two-wavelength oximeters cannot differentiate oxyhemoglobin from carboxyhemoglobin (in carbon monoxide poisoning) or methemoglobin, falsely overestimating oxygenation. Importantly, contemporary biomedical research has highlighted racial disparities in oximeter accuracy: darker skin pigmentation (melanin) absorbs light within the red spectrum, leading to occult hypoxemia—where the oximeter reads normal SpO2 (>92\%) despite true arterial blood gas desaturation (SaO2 < 88\%). Developing equitable optoelectronic sensors and expanding access to affordable, robust oximeters in low-resource clinics are urgent global health imperatives.
+
+
+
+\section{Indian context}
+Respiratory care guidelines mandate that managing childhood pneumonia and acute respiratory failure requires digital pulse oximetry to detect silent hypoxemia ($\text{SpO}_2 < 90\%$) and guide oxygen therapy. Pulse oximeters were non-existent in rural Indian clinics; healthcare workers assessed respiratory illness by counting respiratory rates and observing chest indrawing. Survival remained high because fast breathing ($\ge 50\text{ breaths/min}$ in infants) and chest indrawing are highly sensitive clinical markers of lower respiratory infection. By empirically administering oral amoxicillin or cotrimoxazole to every fast-breathing child, primary workers cured pneumonia without needing electronic pulse oximeters.
+
+\section{Frequently asked questions}
+\begin{enumerate}
+\item \textbf{How did Takuo Aoyagi invent pulse oximetry in 1972?}
+\par\textbf{Answer:} In Tokyo, Japan, Nihon Kohden bioengineer Takuo Aoyagi was attempting to measure cardiac output via dye dilution using an ear densitometer. Frustrated by baseline optical noise caused by pulsating arterial blood, Aoyagi had a genius flash of insight: the arterial pulsation was not noise, but the signal. By measuring the ratio of optical absorption changes at two specific light wavelengths during the arterial pulse beat alone, he realized he could calculate arterial oxygen saturation non-invasively without calibrating for tissue thickness, skin color, or venous blood, inventing the modern pulse oximeter.
+
+\item \textbf{What is the photoplethysmographic and spectrophotometric principle behind dual-wavelength pulse oximetry?}
+\par\textbf{Answer:} Pulse oximetry pairs the Beer-Lambert law with photoplethysmography. The probe houses two LEDs: red light ($660\text{ nm}$) and infrared light ($940\text{ nm}$). Oxygenated hemoglobin ($\text{HbO}_2$) absorbs more infrared light and allows red light to pass; deoxygenated hemoglobin ($\text{Hb}$) absorbs more red light and allows infrared light to pass. The sensor detects pulsating arterial blood (AC component) versus static tissues/venous blood (DC component). The oximeter calculates the 'ratio of ratios': $R = \frac{(\text{AC}/\text{DC})_{660}}{(\text{AC}/\text{DC})_{940}}$, converting this ratio via empirical human calibration curves into displayed arterial oxygen saturation ($\text{SpO}_2$).
+
+\item \textbf{Why does conventional pulse oximetry give dangerously false-normal readings in carbon monoxide poisoning (carboxyhemoglobin)?}
+\par\textbf{Answer:} Carbon monoxide binds hemoglobin with 200 times the affinity of oxygen, forming carboxyhemoglobin (COHb). Carboxyhemoglobin has an optical absorption spectrum at $660\text{ nm}$ (red light) that is virtually identical to oxygenated hemoglobin. Because standard two-wavelength oximeters cannot distinguish carboxyhemoglobin from oxyhemoglobin, the device misinterprets COHb as pure oxygenated hemoglobin, falsely displaying a normal or near-normal $\text{SpO}_2$ ($98\text{ to }100\%$) while the patient suffers profound, lethal cellular tissue hypoxia. Diagnosis requires multi-wavelength pulse CO-oximetry or arterial blood gas co-oximetry.
+
+\item \textbf{What is 'occult hypoxemia' and why does pulse oximetry exhibit racial bias in deeply pigmented skin?}
+\par\textbf{Answer:} Melanin in deeply pigmented skin absorbs light broadly across the red and near-infrared spectrum, scattering photons and altering the transmitted optical pathlength. Large multicenter studies (such as those published in the New England Journal of Medicine in 2020) demonstrated that pulse oximeters overestimate arterial oxygen saturation in Black, Asian, and Hispanic patients, causing 'occult hypoxemia'—where true arterial oxygen saturation ($\text{SaO}_2$) is dangerously low ($<88\%$) while the pulse oximeter reads a reassuring $\text{SpO}_2$ ($92\text{ to }96\%$). This racial bias triples the rate of missed hypoxemia in patients of color, delaying supplemental oxygen, hospital admission, and antiviral therapies.
+
+\item \textbf{What was the impact of the WHO Surgical Safety Checklist and the Lifebox Foundation pulse oximetry initiatives?}
+\par\textbf{Answer:} In 2008, the WHO Global Patient Safety Challenge established the Surgical Safety Checklist, making pulse oximetry mandatory for every surgical patient receiving general anesthesia. However, surveys revealed that over 70,000 operating theaters in low- and middle-income countries completely lacked pulse oximeters. The Lifebox Foundation engineered a low-cost, rugged, battery-powered clinical pulse oximeter tailored for developing nations. In hospital trials, checklist implementation with universal oximetry cut major post-surgical complications and mortality nearly in half.
+\end{enumerate}

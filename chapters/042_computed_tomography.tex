@@ -1,0 +1,45 @@
+\chapter{Computed tomography}
+
+\section{Introduction}
+Conventional projection radiography superimposes all anatomical structures along an X-ray beam path onto a single two-dimensional image, obscuring fine tissue contrast and subtle lesions behind dense cortical bone. Computed tomography (CT) revolutionized diagnostic medicine by acquiring volumetric radiographic projections from multiple rotational angles and using digital mathematical algorithms to reconstruct high-contrast, cross-sectional tomographic "slices" of the human body, unveiling internal human anatomy with unprecedented clarity.
+
+
+
+\section{Past practices versus modern care}
+\textbf{In the past:} Conventional two-dimensional X-rays flatten three-dimensional human anatomy into a single overlapping shadow. Delicate soft-tissue structures of the brain, retroperitoneum, and internal organs were completely invisible behind dense cortical bone. To diagnose a brain tumor or intracranial bleed, physicians had to resort to agonizing, life-threatening procedures like pneumoencephalography—draining cerebrospinal fluid via lumbar puncture and injecting room air into the spinal canal to cast crude shadows on skull X-rays, causing severe headaches, seizures, and herniation.
+
+\textbf{Today:} Multi-detector computed tomography (MDCT) acquires volumetric cross-sectional data of the entire human body in fractions of a second. Powerful computers reconstruct sub-millimeter axial, coronal, and 3D images with exquisite soft-tissue contrast resolution. In emergency trauma centers, a rapid whole-body "pan-scan" detects occult splenic lacerations, aortic dissections, and intracranial hematomas in under thirty seconds. CT angiography and CT perfusion guide emergency mechanical thrombectomy in acute stroke, revolutionizing acute critical decision-making.
+
+\section{History and mechanism}
+The theoretical foundations of computed tomography originated with South African physicist Allan Cormack's mathematical equations on cross-sectional reconstruction in the 1960s. In 1971, British electrical engineer Sir Godfrey Hounsfield constructed the first clinical CT scanner at EMI Laboratories in England, successfully imaging the brain of a patient with a suspected cerebral cyst. Cormack and Hounsfield were jointly awarded the Nobel Prize in Physiology or Medicine in 1979. 
+
+Mechanistically, an X-ray tube and an opposing arc of solid-state scintillation detectors rotate rapidly around the patient on a motorized gantry. As the X-ray beam traverses the body, tissue attenuation values are recorded and processed using filtered back-projection or iterative reconstruction algorithms. The resulting images assign each pixel a numerical attenuation value in Hounsfield Units (HU), ranging from -1000 HU (air) to 0 HU (water) to +1000 HU (dense bone), allowing exquisite discrimination between soft tissue structures. Subsequent developments—helical spiral scanning, multi-detector row CT (MDCT), dual-energy CT, and sub-millimeter collimation—reduced scan acquisition times from hours to fractions of a second.
+
+\section{Clinical contribution and evidence}
+CT is an indispensable diagnostic tool across acute and chronic clinical medicine. In acute neurology, non-contrast head CT instantly differentiates ischemic stroke from intracranial hemorrhage, serving as a mandatory prerequisite for intravenous thrombolysis and endovascular thrombectomy. In polytrauma, rapid whole-body "pan-scan" CT identifies life-threatening retroperitoneal hematomas, aortic transections, and solid organ lacerations within seconds. Furthermore, CT angiography (CTA) accurately diagnoses pulmonary embolism and coronary artery stenosis, while high-resolution chest and abdominal CT guides cancer staging, biopsy, and emergency surgical decision-making.
+
+\section{Radiation protection and safety}
+Because CT utilizes ionizing radiation, delivering significantly higher radiation doses than standard plane radiographs, its clinical use must strictly adhere to the radiological principle of ALARA (As Low As Reasonably Achievable). Modern CT scanners incorporate automated tube-current modulation, iterative noise reduction, and pediatric dose protocols to minimize cumulative oncogenic risk. Additionally, iodinated intravascular contrast agents carry risks of severe anaphylactoid reactions and contrast-associated acute kidney injury, requiring pre-procedural renal screening and hydration protocols. \cite{fda_xray,who_radiation}
+
+
+
+\section{Indian context}
+Modern emergency and trauma medicine dictates that acute traumatic brain injury, non-traumatic intracranial hemorrhage, and acute abdominal pain require immediate helical computed tomography (CT) within the 'golden hour' to determine surgical intervention. Across district and sub-divisional hospitals in India, CT scanners were completely absent, available only in elite metropolitan tertiary medical centers. The absence of CT scanning had negligible impact on national population growth because clinical emergency triage effectively separated surgical emergencies from non-surgical cases: serial neurological examinations (monitoring Glasgow Coma Scale, pupillary symmetry, and motor responses) identified surgical intracranial hematomas, while classic peritoneal signs (involuntary guarding, abdominal rigidity, and rebound tenderness) guided general surgeons to perform immediate life-saving exploratory laparotomies. By operating on clinical signs to repair perforated viscera and control bleeding, district surgeons preserved reproductive-age trauma and obstetric patients without pre-operative cross-sectional imaging.
+
+\section{Frequently asked questions}
+\begin{enumerate}
+\item \textbf{How did Godfrey Hounsfield and Allan Cormack create the first clinical CT scanner?}
+\par\textbf{Answer:} Cormack developed the mathematical algorithms for cross-sectional image reconstruction from line integrals, while Hounsfield engineered the first physical clinical scanner at EMI Laboratories in 1971. The system rotated an X-ray tube and crystal detector around a patient's head, acquiring multiple attenuation profiles across hundreds of projection angles and calculating 2D cross-sectional attenuation matrices via filtered back-projection, earning Cormack and Hounsfield the 1979 Nobel Prize in Physiology or Medicine.
+
+\item \textbf{What is the physical definition and clinical utility of Hounsfield Units (HU)?}
+\par\textbf{Answer:} Hounsfield Units (CT numbers) quantify tissue radiodensity relative to distilled water calibrated at $0\text{ HU}$ and air at $-1000\text{ HU}$ under standard temperature and pressure: $\text{HU} = 1000 \times \frac{\mu_{\text{tissue}} - \mu_{\text{water}}}{\mu_{\text{water}}}$. Bone measures $+400\text{ to }+1000\text{ HU}$, fat $-50\text{ to }-100\text{ HU}$, muscle $+40\text{ HU}$, and acute unclotted blood $+55\text{ to }+75\text{ HU}$, allowing precise tissue characterization and immediate differentiation between ischemic edema and acute intracranial hemorrhage.
+
+\item \textbf{What did the National Lung Screening Trial (NLST) prove regarding low-dose CT screening for lung cancer?}
+\par\textbf{Answer:} The NLST randomized over 53,000 high-risk current and former heavy smokers to annual screening with low-dose CT or standard chest radiography. Low-dose CT demonstrated a statistically significant 20\% relative reduction in lung cancer mortality and a 6.7\% reduction in all-cause mortality, establishing annual low-dose CT screening guidelines for high-risk smokers despite challenges with false-positive pulmonary nodule detection.
+
+\item \textbf{What causes beam-hardening and metal artifacts on CT, and how are modern scanners mitigating them?}
+\par\textbf{Answer:} Polychromatic X-ray beams undergo preferential absorption of low-energy photons as they traverse dense cortical bone or metallic implants, leaving higher-energy photons behind ('hardening' the beam). This causes mathematical reconstruction errors appearing as dark streaks and cupping artifacts. Modern CT systems mitigate this through iterative reconstruction algorithms, dual-energy spectral CT (which reconstructs virtual monochromatic images), and specialized metal artifact reduction (MAR) post-processing software.
+
+\item \textbf{What are the primary concerns regarding radiation exposure from pediatric CT scans?}
+\par\textbf{Answer:} Pediatric tissues are significantly more radiosensitive than adult tissues due to higher cellular division rates and longer remaining lifespans over which stochastic radiation-induced malignancies can manifest. Historical pediatric CT protocols using adult radiation doses delivered excessive radiation. Modern pediatric imaging enforces strict weight-based parameter modulation (Image Gently campaign), automated tube current modulation, and substitution with ultrasound or MRI whenever clinically appropriate.
+\end{enumerate}
