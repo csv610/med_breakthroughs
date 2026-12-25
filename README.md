@@ -10,7 +10,7 @@ The manuscript contains 101 chapters in total: 100 numbered breakthrough chapter
 - `chapters/` contains the individual chapter sources, numbered to match their order in the book.
 - `indian_medical_paradox.tex` contains the opening essay, “India's Health Transition: Lessons for Global Medicine.”
 - `references.tex` contains the bibliography and evidence notes.
-- `med_breakthoughs.pdf` is the compiled book (332 pages in the current build).
+- `med_breakthoughs.pdf` is the compiled book (333 pages in the current build).
 
 ## Accuracy review
 
